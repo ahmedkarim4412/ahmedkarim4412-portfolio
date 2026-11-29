@@ -1,0 +1,4 @@
+Revenue = SUMX(Sales, Sales[quantity] * Sales[unit_price])
+Orders = DISTINCTCOUNT(Sales[order_id])
+Units Sold = SUM(Sales[quantity])
+Average Order Value = DIVIDE([Revenue], [Orders])
